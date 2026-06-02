@@ -7,8 +7,7 @@
 <!-- v0 / Cursor / Lovable / other -->
 
 ## Prototype Link
-<!-- Paste the shareable URL -->
-
+(https://mood-to-calm-guide.lovable.app/)
 ## AI Value Archetype
 <!-- Automator / Copilot / Oracle / Creator / Orchestrator -->
 
